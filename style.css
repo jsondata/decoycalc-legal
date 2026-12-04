@@ -1,0 +1,7 @@
+body { margin: 0; color: #202521; background: #f5f3ec; font: 17px/1.6 system-ui, sans-serif; }
+main { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+nav, .date { color: #50574c; }
+a { color: #784521; }
+h1 { line-height: 1.12; }
+h2 { margin: 1.65rem 0 .25rem; font-size: 1.18rem; }
+p { margin: .3rem 0 1rem; }
